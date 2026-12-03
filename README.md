@@ -1,3 +1,3 @@
-# Hi, I'm Sandra 👋
+# Hi, I'm Shuxin Liu👋 
 
-欢迎来到我的 GitHub 主页！
+You cna also call me Sandra or Tomato!
